@@ -24,3 +24,5 @@ transcripts' hashes.
   of shipping a verifier that agrees with nothing.
 - Two places to edit when the rules change; the transcripts make that cheap to
   get right.
+
+test

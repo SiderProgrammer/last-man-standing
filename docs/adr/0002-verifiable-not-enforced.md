@@ -38,3 +38,5 @@ dismisses by then, the result finalises.
 - The attestor is not independent of the operator yet; it runs in its own
   process and replays before it signs, which is a seam for independence, not
   independence.
+
+test

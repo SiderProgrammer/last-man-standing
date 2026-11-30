@@ -10,3 +10,5 @@ test game with a few real players (mainnet real wallets)?
 add leaderboard with players win ratio?
 in-game prediction market?
 other strikers hitting the same guard deal reduced damage?
+
+test

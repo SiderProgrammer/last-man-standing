@@ -37,3 +37,5 @@ out of it.
 - Restarts become routine, only one server can stay awake on the free hours, and nothing
   has been measured on Render's CPU. [HOSTING.md](../HOSTING.md) lists the risks, including
   two to test first because they could break redeploys.
+
+test

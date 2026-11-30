@@ -189,3 +189,5 @@ These risks are acceptable only because nobody is meant to have real money at st
 Hosting is not what makes the mainnet demo safe: the limits in
 [TODO.md](TODO.md), section 8, are. If other people's money is ever really involved,
 move to a paid instance first, along with everything else section 5 lists.
+
+test

@@ -34,3 +34,5 @@ and one that can renew its own powers is the same thing.
   pause.
 - The phase can end before governance is ready to act. That is the price of a
   removal nobody can block.
+
+test

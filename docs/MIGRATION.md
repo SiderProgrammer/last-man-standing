@@ -321,3 +321,5 @@ Found while writing this. None are fixed yet:
 - **Results finalise during a pause.** That's deliberate, but if the bug is in the
   payout maths, the guardian has to veto every `Proposed` match by hand within
   its window (1 hour by default).
+
+test

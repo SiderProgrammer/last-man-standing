@@ -673,3 +673,5 @@ independent audit, and there has not been one.**
 | --- | --- |
 | [`contracts/x-ray/`](../contracts/x-ray/x-ray.md) | A pre-audit report: threat model, entry points and invariants. A snapshot, not kept up to date. |
 | [`.solidity-auditor/runs/`](../.solidity-auditor/runs/20261103-180302/full-report.md) | A security review with twelve findings. Eight are fixed; three are unchanged and described in the docs (7, 9 and 11); one is a known limit (12, sLMS transfers freely). Its header says which is which. |
+
+test

@@ -922,3 +922,5 @@ npm run sol:snapshot   # refresh contracts/.gas-snapshot
 npm run dev --workspace @lms/server    # ws://localhost:8787
 npm run dev --workspace @lms/client    # http://localhost:5173
 ```
+
+test

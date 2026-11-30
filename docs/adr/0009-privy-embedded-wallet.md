@@ -28,3 +28,5 @@ identity.
 - The Privy check itself (an authorisation for our delegate on Base Sepolia)
   needs a Privy app and is not done, so Privy is not in the client yet. The
   README's wallet matrix says so.
+
+test
