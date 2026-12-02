@@ -20,5 +20,3 @@ supersedes it.
 | [0010](0010-break-freely-one-instance.md) | Wire, storage and schema may break; fresh deploys; one server instance | Q21–Q24 |
 | [0011](0011-two-resolvers-pinned-by-golden-transcripts.md) | Two match resolvers, pinned by golden transcripts | M22 |
 | [0012](0012-launch-scope.md) | Testnet, then a mainnet demo; Render's free tier; Privy and the dispute bond deferred | Launch |
-
-test

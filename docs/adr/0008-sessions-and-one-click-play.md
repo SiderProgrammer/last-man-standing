@@ -32,5 +32,3 @@ took the key's word for the wallet's.
   delegate, which injected wallets cannot be asked for (0009).
 - One-click play is Base only. Spoke joins stay normal transactions through
   `SpokeRouter`; one-click on spokes is out of scope.
-
-test

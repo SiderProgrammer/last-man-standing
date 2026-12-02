@@ -23,5 +23,3 @@ say what is and is not guaranteed. Run it on testnet only.
 - Every later decision is judged by "would this be acceptable with real
   money", which is why trade-offs such as the guardian's liveness assumption
   are written down rather than left implicit.
-
-test

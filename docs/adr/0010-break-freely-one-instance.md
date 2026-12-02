@@ -27,5 +27,3 @@ the matchmaking queue live in one process's memory.
   zero-downtime deploy overlaps the two.
 - Scaling out would need shared rooms, a shared queue and shared rate limits;
   that is a later decision, not this one.
-
-test

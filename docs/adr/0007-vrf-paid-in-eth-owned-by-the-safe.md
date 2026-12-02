@@ -25,5 +25,3 @@ subscription decides which consumers may spend it.
 - VRF does not retry a failed callback, so the adapter never reverts on one:
   it stores the word and anyone can `deliver` it again. A request that is never
   answered ends in `cancelMatch` and a refund.
-
-test

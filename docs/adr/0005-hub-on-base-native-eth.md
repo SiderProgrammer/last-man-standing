@@ -25,5 +25,3 @@ gas token with the chains players arrive from.
   before the escrow sees anything.
 - Base has a sequencer; the escrow checks the sequencer uptime feed where one
   exists, and Base Sepolia has none.
-
-test

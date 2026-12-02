@@ -607,5 +607,3 @@ minute and 20 a day, enforced on the server. It sends the whole match in one
 call, so that is about twenty analyses a day; set `ANALYST_RPM` and
 `ANALYST_RPD` to your project's limits once billing is on. `.env.example` lists the other knobs: model, effort, per-wallet quota,
 concurrency, daily budget and deadline.
-
-test

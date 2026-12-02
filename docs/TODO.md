@@ -315,5 +315,3 @@ on a real chain, with no promotion and no money meant to go in. This is not a la
   AI-assisted. Never describe it as production-ready.
 
 The fuzz campaign in section 4 comes before this, as it does for testnet.
-
-test

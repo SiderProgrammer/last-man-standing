@@ -201,5 +201,3 @@ prices each join and is added to the page's Content-Security-Policy.
    **Collect to Arbitrum Sepolia**. The first click shows what arrives after
    Across's fee; the second signs the withdrawal, and the server submits it on
    Base Sepolia from `SESSION_RELAYER_PK`, which needs a little Base Sepolia ETH.
-
-test

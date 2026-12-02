@@ -33,5 +33,3 @@ rewards. Rewards that vote at once would also let a farmer buy governance.
   governance can raise it.
 - Governance starts quiet: nothing votes until players hold enough vested,
   staked LMS to meet the quorum floor.
-
-test
